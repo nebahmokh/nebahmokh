@@ -28,4 +28,4 @@ Free Additional Maths notes and exam kits, plus a YouTube channel.
 I was first author on a 2012 IEEE ISBEIA paper from my MSc, comparing simulated and measured temperatures in bone drilling. [doi:10.1109/ISBEIA.2012.6422903](https://doi.org/10.1109/ISBEIA.2012.6422903)
 
 ## Say hi
-[LinkedIn](https://www.linkedin.com/in/munaibah-mokhtar-711b11140/) or munaibah@gmail.com
+[LinkedIn](https://www.linkedin.com/in/munaibah-mokhtar-711b11140/)
